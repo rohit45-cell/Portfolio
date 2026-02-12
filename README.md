@@ -1,115 +1,112 @@
-🚀 Ganesh M - Python Full Stack Developer Portfolio
-📋 Table of Contents
-Overview
+# 🚀 Ganesh M – Python Full Stack Developer Portfolio
 
-Features
+A modern, interactive **portfolio website** built using **React.js**, designed to showcase my skills, projects, experience, and achievements as a **Python Full Stack Developer** specializing in **Django & React**.
 
-Tech Stack
+🌐 **Live Demo:** https://ganesh45.netlify.app
 
-Project Structure
+---
 
-Installation
+## 📋 Table of Contents
 
-Usage
+- [Overview](#-overview)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Project Structure](#-project-structure)
+- [Installation](#-installation)
+- [Usage](#-usage)
+- [Components](#-components)
+- [Animations & Effects](#-animations--effects)
+- [Responsive Design](#-responsive-design)
+- [Performance Optimizations](#-performance-optimizations)
+- [SEO & Accessibility](#-seo--accessibility)
+- [Deployment](#-deployment)
+- [Customization](#-customization)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Contact](#-contact)
 
-Components
+---
 
-Animations & Effects
+## 📖 Overview
 
-Responsive Design
+This portfolio is a **fully responsive, animated, and interactive web application** built with **React 18**.  
+It highlights my professional journey, technical expertise, featured projects, certifications, and education using modern UI/UX principles.
 
-Performance Optimizations
+The website includes **custom cursor effects, particle animations, smooth transitions, and performance optimizations** to deliver a premium user experience.
 
-SEO & Accessibility
+---
 
-Deployment
+## ✨ Features
 
-Customization
+### 🎨 Visual & UI/UX
+- Custom cursor with trail and hover effects
+- Particle animation system following mouse movement
+- Animated loading screen with progress bar
+- Typing animation for professional titles
+- Gradient text and background animations
+- Confetti animation on resume download
+- Smooth scrolling with active section tracking
+- 3D hover effects (lift, glow, scale)
+- Dark / Light theme toggle
+- Mobile-responsive hamburger menu
 
-Contributing
+---
 
-License
+## 📱 Content Sections
 
-Contact
+- **Hero Section** – Animated typing text and intro
+- **About Me** – Stats and philosophy cards
+- **Technical Skills** – Proficiency bars and descriptions
+- **Featured Projects** – Status badges and tech stack
+- **Work Experience** – Roles, achievements, and responsibilities
+- **Education** – Academic details
+- **Certifications** – Skill tags and credential IDs
+- **Languages** – Proficiency levels
+- **Contact Section** – Social links and contact form
 
-📖 Overview
-This is a modern, interactive portfolio website built with React.js for Ganesh M, a Python Full Stack Developer specializing in Django and React JS. The portfolio showcases professional experience, technical skills, projects, certifications, and education in an engaging, animated interface with custom cursor effects, particle animations, and responsive design.
+---
 
-Live Demo: ganesh45.netlify.app
+## 🛠️ Functionality
 
-✨ Features
-🎨 Visual & UI/UX
-Custom Cursor with trail effects and hover state changes
+- ATS-optimized resume download
+- Interactive navigation with active state indicators
+- Back-to-top button with smooth scrolling
+- Mobile sidebar with slide-in animation
+- Social links with hover tooltips
+- Project demo & GitHub code buttons
+- Email contact integration
+- Print-friendly styles
 
-Particle Animation System that follows mouse movement
+---
 
-Loading Screen with animated progress bar
+## 💻 Tech Stack
 
-Typing Animation for professional titles
+### Frontend
+- **React 18** – UI Library
+- **JavaScript (ES6+)** – Core language
+- **HTML5** – Structure
+- **CSS3** – Styling & animations
 
-Gradient Animations on text and backgrounds
+### Development Tools
+- **Create React App** – Project setup
+- **Git & GitHub** – Version control
+- **VS Code** – Code editor
+- **Netlify** – Deployment platform
 
-Confetti Animation on resume download
+---
 
-Smooth Scroll with active section tracking
+## 📂 Project Structure
 
-3D Hover Effects with lift, glow, and scale
-
-Mobile-responsive hamburger menu
-
-Theme Toggle (Dark/Light)
-
-📱 Content Sections
-Hero Section with animated typing text
-
-About Me with stats and philosophy cards
-
-Technical Skills with proficiency bars and descriptions
-
-Featured Projects with status badges and tech stack
-
-Work Experience with achievements and responsibilities
-
-Education with detailed academic information
-
-Certifications with skill tags and credential IDs
-
-Languages with proficiency levels
-
-Contact Section with social links and contact form
-
-🛠️ Functionality
-ATS-Optimized Resume download functionality
-
-Interactive Navigation with active state indicators
-
-Back to Top button with smooth scroll
-
-Mobile Sidebar with slide-in animation
-
-Social Links with hover tooltips
-
-Project Demo & Code buttons
-
-Email Contact integration
-
-Print-friendly styles
-
-💻 Tech Stack
-Frontend
-React 18 - UI library
-
-JavaScript ES6+ - Core language
-
-CSS3 with custom animations
-
-HTML5 - Structure
-
-Development Tools
-Create React App - Project setup
-
-Git & GitHub - Version control
-
-VS Code - Code editor
-
-Netlify - Deployment platform
+```text
+portfolio/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   ├── sections/
+│   ├── assets/
+│   ├── styles/
+│   ├── App.js
+│   └── index.js
+├── README.md
+└── package.json
